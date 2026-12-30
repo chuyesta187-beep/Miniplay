@@ -19,11 +19,11 @@
 <aside class="mobile-menu" id="mobile-menu" aria-hidden="true">
   <div class="mobile-menu-head"><strong>Menú</strong><button class="mobile-menu-close" type="button" aria-label="Cerrar menú">×</button></div>
   <label class="mobile-menu-search"><span>⌕</span><input type="search" placeholder="Buscar juegos..." aria-label="Buscar juegos" disabled></label>
-  <nav><a href="#inicio">◆ <span>Inicio</span></a><a href="#juegos">🎮 <span>Juegos</span></a><a href="#ranking">🏆 <span>Ranking</span></a><a href="#perfil">● <span>Perfil</span></a><a href="#favoritos">♥ <span>Favoritos</span></a></nav>
+  <nav><a href="#inicio">◆ <span>Inicio</span></a><a href="#juegos"><span class="nav-symbol game-symbol" aria-hidden="true"></span><span>Juegos</span></a><a href="#ranking"><span class="nav-symbol rank-symbol" aria-hidden="true"></span><span>Ranking</span></a><a href="#perfil">● <span>Perfil</span></a><a href="#favoritos"><span class="nav-symbol heart-symbol" aria-hidden="true"></span><span>Favoritos</span></a></nav>
   <button class="mobile-menu-login" type="button">♟ &nbsp; Iniciar sesión</button>
 </aside>
 <aside class="sidebar">
-  <nav><a class="active" href="#inicio"><span>◆</span>Inicio</a><a href="#juegos"><span>🎮</span>Juegos</a><a href="#ranking"><span>🏆</span>Ranking</a><a href="#perfil"><span>●</span>Perfil</a><a href="#favoritos"><span>♥</span>Favoritos</a></nav>
+  <nav><a class="active" href="#inicio"><span>◆</span>Inicio</a><a href="#juegos"><span class="nav-symbol game-symbol" aria-hidden="true"></span>Juegos</a><a href="#ranking"><span class="nav-symbol rank-symbol" aria-hidden="true"></span>Ranking</a><a href="#perfil"><span>●</span>Perfil</a><a href="#favoritos"><span>♥</span>Favoritos</a></nav>
   <div class="side-promo"><b>♛</b><p>¡Juega, gana y<br>destaca en Miniplay!</p></div>
 </aside>
 <main id="inicio">
@@ -31,12 +31,12 @@
   <div class="hero-copy"><h1>Mini<span>play</span><em>〃</em></h1><h2>Entra, juega y <span>diviértete.</span></h2><p class="sub">Miles de minijuegos gratis, solo en Miniplay.</p><a class="play" href="#juegos">▶ &nbsp; Jugar ahora</a></div>
   <div class="hero-art" aria-hidden="true"><div class="crown">♛</div><div class="controller"><div class="cross">✚</div><div class="buttons"><i></i><i></i><i></i><i></i></div></div><div class="spark s1">✦</div><div class="spark s2">✧</div><div class="hill h1"></div><div class="hill h2"></div></div>
 </section>
-<section class="categories"><div class="section-head"><h3><span>🎮</span> Categorías populares</h3><a class="see-all" href="#juegos">Ver todas →</a></div><div class="category-grid">
-<div class="category red"><b>🏎️</b><span>Carreras</span></div><div class="category blue"><b>🥷</b><span>Acción</span></div><div class="category green"><b>🧱</b><span>Plataformas</span></div><div class="category orange"><b>🧩</b><span>Puzzles</span></div><div class="category cyan"><b>⚽</b><span>Deportes</span></div><div class="category purple"><b>🕹️</b><span>Arcade</span></div><div class="category pink"><b>👾</b><span>Multijugador</span></div>
+<section class="categories"><div class="section-head"><h3>Categorías populares</h3><a class="see-all" href="#juegos">Ver todas →</a></div><div class="category-grid">
+<div class="category red"><b class="cat-icon race" aria-hidden="true"></b><span>Carreras</span></div><div class="category blue"><b class="cat-icon action" aria-hidden="true"></b><span>Acción</span></div><div class="category green"><b class="cat-icon platform" aria-hidden="true"></b><span>Plataformas</span></div><div class="category orange"><b class="cat-icon puzzle" aria-hidden="true"></b><span>Puzzles</span></div><div class="category cyan"><b class="cat-icon sport" aria-hidden="true"></b><span>Deportes</span></div><div class="category purple"><b class="cat-icon arcade" aria-hidden="true"></b><span>Arcade</span></div><div class="category pink"><b class="cat-icon multi" aria-hidden="true"></b><span>Multijugador</span></div>
 </div></section>
-<section class="games" id="juegos"><div class="section-head"><h3><span>⭐</span> Juegos populares</h3><span class="coming">PRÓXIMAMENTE</span></div><div class="empty"><div class="empty-icon">🎮</div><h4>Estamos preparando los juegos</h4><p>Muy pronto podrás jugar aquí.</p></div></section>
+<section class="games" id="juegos"><div class="section-head"><h3>Juegos populares</h3><span class="coming">PRÓXIMAMENTE</span></div><div class="empty"><div class="empty-icon" aria-hidden="true"><span></span></div><h4>Estamos preparando los juegos</h4><p>Muy pronto podrás jugar aquí.</p></div></section>
 <footer>© 2026 Miniplay · Hecho para divertirse</footer>
 </main>
-<nav class="mobile-nav"><a class="active" href="#inicio">◆<small>Inicio</small></a><a href="#juegos">🎮<small>Juegos</small></a><a href="#ranking">🏆<small>Ranking</small></a><a href="#perfil">●<small>Perfil</small></a></nav>
+<nav class="mobile-nav"><a class="active" href="#inicio">◆<small>Inicio</small></a><a href="#juegos">🎮<small>Juegos</small></a><a href="#ranking"><i class="nav-symbol rank-symbol"></i><small>Ranking</small></a><a href="#perfil">●<small>Perfil</small></a></nav>
 <script src="script.js"></script>
 </body></html>
