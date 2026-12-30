@@ -1,0 +1,1 @@
+# Miniplay\n\nLanding responsive para escritorio y móviles. La sección de juegos queda vacía por ahora, lista para integrar juegos más adelante.\n\n## Desarrollo\nAbre `index.html` en un navegador. No requiere dependencias ni proceso de compilación.
