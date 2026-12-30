@@ -14,6 +14,20 @@
   <label class="search"><span>⌕</span><input type="search" placeholder="Buscar juegos..." aria-label="Buscar juegos" disabled></label>
   <div class="top-actions"><button class="theme" aria-label="Cambiar tema" title="Cambiar tema">☼</button><button class="login"><span>♟</span> Iniciar sesión</button></div>
 </header>
+<button class="mobile-menu-toggle" type="button" aria-label="Abrir menú" aria-controls="mobile-menu" aria-expanded="false">☰</button>
+<div class="mobile-menu-backdrop" hidden></div>
+<aside class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <div class="mobile-menu-head"><strong>Menú</strong><button class="mobile-menu-close" type="button" aria-label="Cerrar menú">×</button></div>
+  <label class="mobile-menu-search"><span>⌕</span><input type="search" placeholder="Buscar juegos..." aria-label="Buscar juegos" disabled></label>
+  <nav>
+    <a href="#inicio">◆ <span>Inicio</span></a>
+    <a href="#juegos">🎮 <span>Juegos</span></a>
+    <a href="#ranking">🏆 <span>Ranking</span></a>
+    <a href="#perfil">● <span>Perfil</span></a>
+    <a href="#favoritos">♥ <span>Favoritos</span></a>
+  </nav>
+  <button class="mobile-menu-login" type="button">♟ &nbsp; Iniciar sesión</button>
+</aside>
 <aside class="sidebar">
   <nav><a class="active" href="#inicio"><span>◆</span>Inicio</a><a href="#juegos"><span>🎮</span>Juegos</a><a href="#ranking"><span>🏆</span>Ranking</a><a href="#perfil"><span>●</span>Perfil</a><a href="#favoritos"><span>♥</span>Favoritos</a></nav>
   <div class="side-promo"><b>♛</b><p>¡Juega, gana y<br>destaca en Miniplay!</p></div>
